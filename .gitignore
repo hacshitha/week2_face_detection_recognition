@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+models/*.yml
+models/labels.json
+dataset/*
+!dataset/.gitkeep
+!models/.gitkeep
